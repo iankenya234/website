@@ -1,130 +1,194 @@
-/* Body */
+/* =====================================
+   AKAN NAME GENERATOR
+   Author: Ian
+====================================== */
 
-body{
-
-    background-color:#f4f4f4;
-    font-family:Arial, Helvetica, sans-serif;
-    color:#333;
-    line-height:1.8;
-    margin:0;
-    padding:0;
-
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* Header */
-
-header{
-
-    background:#0077b6;
-    color:white;
-    text-align:center;
-    padding:20px;
-
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
-/* Navigation */
-
-nav{
-
-    background:#023e8a;
-    text-align:center;
-    padding:15px;
-
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 0.8s ease-in-out;
 }
 
-nav a{
-
-    color:white;
-    text-decoration:none;
-    margin:15px;
-    font-weight:bold;
-    font-size:18px;
-
+header {
+    text-align: center;
+    margin-bottom: 30px;
 }
 
-nav a:hover{
-
-    color:yellow;
-
+header h1 {
+    color: #0077cc;
+    font-size: 2.4rem;
+    margin-bottom: 10px;
 }
 
-/* Main Heading */
-
-h1{
-
-    color:red;
-    text-align:center;
-    font-size:42px;
-    font-weight:bold;
-
+.description {
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
 }
 
-/* Sub Headings */
-
-h2{
-
-    color:#0077b6;
-    font-size:30px;
-    text-align:left;
-
+.form-group {
+    margin-bottom: 20px;
 }
 
-/* Paragraph */
-
-p{
-
-    font-size:20px;
-    font-style:italic;
-    line-height:1.7;
-
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
 }
 
-/* Images */
-
-img{
-
-    width:400px;
-    border-radius:10px;
-    border:4px solid #0077b6;
-
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: 0.3s;
 }
 
-/* Section */
-
-section{
-
-    padding:20px;
-
+input[type="number"]:focus {
+    border-color: #0077cc;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0,119,204,0.3);
 }
 
-/* Footer */
-
-footer{
-
-    background:#0077b6;
-    color:white;
-    text-align:center;
-    padding:15px;
-    margin-top:20px;
-
+.gender-section {
+    margin: 25px 0;
 }
 
-/* Button Style (Optional Practice) */
-
-button{
-
-    background:#0077b6;
-    color:white;
-    padding:12px 20px;
-    border:none;
-    border-radius:5px;
-    font-size:18px;
-    cursor:pointer;
-
+.gender-options {
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
 }
 
-button:hover{
+.gender-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
 
-    background:#023e8a;
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
 
-} 
+button {
+    flex: 1;
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.calculate-btn {
+    background: #0077cc;
+    color: white;
+}
+
+.calculate-btn:hover {
+    background: #005fa3;
+    transform: translateY(-2px);
+}
+
+.reset-btn {
+    background: #f44336;
+    color: white;
+}
+
+.reset-btn:hover {
+    background: #d32f2f;
+    transform: translateY(-2px);
+}
+
+.result {
+    margin-top: 35px;
+    background: #f4f9ff;
+    border-left: 6px solid #0077cc;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.result h2 {
+    color: #0077cc;
+    margin-bottom: 15px;
+}
+
+#output {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 1.9rem;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .gender-options {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #output {
+        font-size: 18px;
+    }
+}
