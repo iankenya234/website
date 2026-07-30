@@ -105,11 +105,11 @@ akan-name-generator/
 
 ## Contact Information
 
-Email: your-email@example.com
+Email: ianmusili234@gmail.com
 
 GitHub:
 
-https://github.com/YOUR_USERNAME
+https://github.com/iankenya234
 
 ---
 
